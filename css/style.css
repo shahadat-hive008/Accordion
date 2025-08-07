@@ -1,0 +1,69 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.accordion {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.accordion-heading-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+@media screen and (min-width: 767px) {
+  .accordion-heading-title {
+    font-size: 36px;
+    margin-bottom: 40px;
+  }
+}
+.accordion-container-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.accordion-container {
+  width: 60%;
+  margin-bottom: 10px;
+}
+.accordion-container-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 10px;
+  padding: 10px;
+  box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+  cursor: pointer;
+}
+.accordion-container-header-title {
+  font-size: 20px;
+}
+@media screen and (min-width: 767px) {
+  .accordion-container-header-title {
+    font-size: 28px;
+  }
+}
+.accordion-container-header-icons-add {
+  display: inline-block;
+}
+.accordion-container-header-icons-remove {
+  display: none;
+}
+.accordion-container-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease-in;
+}
+
+/*# sourceMappingURL=style.css.map */
